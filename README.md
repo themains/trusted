@@ -1,5 +1,7 @@
 ## Trusted (McAfee) Domain Classifier
 
+> **Archived.** McAfee retired the TrustedSource lookup this script scraped, so the script no longer works. The labels it produced for 1,011,110 domains from 2004 comScore browsing data remain available on Dataverse: [doi:10.7910/DVN/BPS1OK](https://doi.org/10.7910/DVN/BPS1OK) (CC0). To classify domains today, see [piedomains](https://github.com/themains/piedomains).
+
 Relying on commercial APIs is not optimal. For one, we generally don't know the error they make in classifying the content of domains. (To my knowledge, no one publishes error rates. But even where they do, it would be inadvisable to take them on faith.) So to calibrate the error, one may want to handcode a large random sample of domains and report the confusion matrix. Or better yet perhaps, one may want to devise own algorithm to categorize domains. Both are easy enough to do but need some doing. For now, APIs. 
 
 There are a variety of APIs in the market that provide off-the-shelf solutions for categorizing the content hosted on different domains. Prominent among them are: [Zvelvo](https://zvelo.com/), [Similar Web](https://developer.similarweb.com/website_categorization_API), [DatumBox](http://www.datumbox.com/machine-learning-api/), [Fortiguard](http://www.fortiguard.com/static/webfiltering.html) and [Trusted Source](http://www.trustedsource.org/en/feedback/url).
